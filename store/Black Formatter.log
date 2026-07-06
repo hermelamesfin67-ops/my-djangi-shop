@@ -1,0 +1,136 @@
+2026-07-05 00:00:54.506 [info] Name: Black Formatter
+2026-07-05 00:00:54.506 [info] Module: black
+2026-07-05 00:00:54.506 [info] Default formatter is set to ms-python.autopep8 for workspace c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:00:54.506 [warning] Black Formatter is NOT set as the default formatter for workspace c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:00:54.506 [warning] To set Black Formatter as the default formatter, add the following to your settings.json file:
+2026-07-05 00:00:54.506 [warning] 
+"[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter"
+}
+2026-07-05 00:00:54.506 [info] Python extension loading
+2026-07-05 00:00:54.506 [info] Waiting for interpreter from ms-python.python-environments extension.
+2026-07-05 00:00:54.506 [info] Server restart triggered by: interpreter change
+2026-07-05 00:00:54.506 [info] No interpreter found from setting black-formatter.interpreter
+2026-07-05 00:00:54.506 [info] Getting interpreter from ms-python.python extension for workspace c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:00:54.506 [info] Python extension loaded
+2026-07-05 00:00:54.506 [info] Interpreter from ms-python.python extension for c:\Users\yoga\Desktop\django-work-place\shopping_cart: C:\Users\yoga\AppData\Local\Programs\Python\Python313\python.exe
+2026-07-05 00:00:54.506 [info] No interpreter found from setting black-formatter.interpreter
+2026-07-05 00:00:54.507 [info] Getting interpreter from ms-python.python extension for workspace c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:00:54.507 [info] Interpreter from ms-python.python extension for c:\Users\yoga\Desktop\django-work-place\shopping_cart: C:\Users\yoga\AppData\Local\Programs\Python\Python313\python.exe
+2026-07-05 00:00:54.507 [info] Server run command: C:\Users\yoga\AppData\Local\Programs\Python\Python313\python.exe c:\Users\yoga\.vscode\extensions\ms-python.black-formatter-2026.6.0\bundled\tool\lsp_server.py
+2026-07-05 00:00:54.507 [info] Server CWD: c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:00:54.507 [info] Server: Start requested.
+2026-07-05 00:00:58.048 [info] CWD Server: c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:00:58.049 [info] Settings received on server:
+[
+    {
+        "cwd": "c:\\Users\\yoga\\Desktop\\django-work-place\\shopping_cart",
+        "workspace": "file:///c%3A/Users/yoga/Desktop/django-work-place/shopping_cart",
+        "args": [],
+        "path": [],
+        "interpreter": [
+            "C:\\Users\\yoga\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        ],
+        "importStrategy": "useBundled",
+        "showNotifications": "off",
+        "serverTransport": "stdio"
+    }
+]
+
+2026-07-05 00:00:58.050 [info] Global settings received on server:
+{
+    "cwd": "${workspaceFolder}",
+    "workspace": "C:\\Users\\yoga\\AppData\\Local\\Programs\\Microsoft VS Code",
+    "args": [],
+    "path": [],
+    "interpreter": [],
+    "importStrategy": "useBundled",
+    "showNotifications": "off",
+    "serverTransport": "stdio"
+}
+
+2026-07-05 00:00:58.050 [info] sys.path used to run Server:
+   c:\Users\yoga\.vscode\extensions\ms-python.black-formatter-2026.6.0\bundled\libs
+   c:\Users\yoga\.vscode\extensions\ms-python.black-formatter-2026.6.0\bundled\tool
+   C:\Users\yoga\AppData\Local\Programs\Python\Python313\python313.zip
+   C:\Users\yoga\AppData\Local\Programs\Python\Python313\DLLs
+   C:\Users\yoga\AppData\Local\Programs\Python\Python313\Lib
+   C:\Users\yoga\AppData\Local\Programs\Python\Python313
+   C:\Users\yoga\AppData\Local\Programs\Python\Python313\Lib\site-packages
+2026-07-05 00:00:58.051 [info] C:\Users\yoga\AppData\Local\Programs\Python\Python313\python.exe -m black --version
+2026-07-05 00:00:58.051 [info] CWD formatter: c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:00:59.312 [info] Version info for formatter running for C:\Users\yoga\Desktop\django-work-place\shopping_cart:
+black, 26.1.0 (compiled: no)
+Python (CPython) 3.13.5
+
+2026-07-05 00:00:59.313 [info] SUPPORTED black>=22.3.0
+FOUND black==26.1.0
+
+2026-07-05 00:02:08.200 [info] Name: Black Formatter
+2026-07-05 00:02:08.201 [info] Module: black
+2026-07-05 00:02:08.201 [info] Default formatter is set to ms-python.autopep8 for workspace c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:02:08.201 [warning] Black Formatter is NOT set as the default formatter for workspace c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:02:08.201 [warning] To set Black Formatter as the default formatter, add the following to your settings.json file:
+2026-07-05 00:02:08.201 [warning] 
+"[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter"
+}
+2026-07-05 00:02:08.201 [info] Python extension loading
+2026-07-05 00:02:08.201 [info] Waiting for interpreter from ms-python.python-environments extension.
+2026-07-05 00:02:10.367 [info] Server restart triggered by: interpreter change
+2026-07-05 00:02:10.368 [info] No interpreter found from setting black-formatter.interpreter
+2026-07-05 00:02:10.368 [info] Getting interpreter from ms-python.python extension for workspace c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:02:10.368 [info] Python extension loaded
+2026-07-05 00:02:10.372 [info] Interpreter from ms-python.python extension for c:\Users\yoga\Desktop\django-work-place\shopping_cart: C:\Users\yoga\AppData\Local\Programs\Python\Python313\python.exe
+2026-07-05 00:02:10.373 [info] No interpreter found from setting black-formatter.interpreter
+2026-07-05 00:02:10.373 [info] Getting interpreter from ms-python.python extension for workspace c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:02:10.376 [info] Interpreter from ms-python.python extension for c:\Users\yoga\Desktop\django-work-place\shopping_cart: C:\Users\yoga\AppData\Local\Programs\Python\Python313\python.exe
+2026-07-05 00:02:10.746 [info] Server run command: C:\Users\yoga\AppData\Local\Programs\Python\Python313\python.exe c:\Users\yoga\.vscode\extensions\ms-python.black-formatter-2026.7.11811009\bundled\tool\lsp_server.py
+2026-07-05 00:02:10.746 [info] Server CWD: c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:02:10.747 [info] Server: Start requested.
+2026-07-05 00:02:24.209 [info] CWD Server: c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:02:24.348 [info] Settings used to run Server:
+[
+    {
+        "cwd": "c:\\Users\\yoga\\Desktop\\django-work-place\\shopping_cart",
+        "workspace": "file:///c%3A/Users/yoga/Desktop/django-work-place/shopping_cart",
+        "args": [],
+        "path": [],
+        "interpreter": [
+            "C:\\Users\\yoga\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        ],
+        "importStrategy": "useBundled",
+        "showNotifications": "off",
+        "serverTransport": "stdio"
+    }
+]
+
+2026-07-05 00:02:24.358 [info] Global settings:
+{
+    "cwd": "${workspaceFolder}",
+    "workspace": "C:\\Users\\yoga\\AppData\\Local\\Programs\\Microsoft VS Code",
+    "args": [],
+    "path": [],
+    "interpreter": [],
+    "importStrategy": "useBundled",
+    "showNotifications": "off",
+    "serverTransport": "stdio"
+}
+
+2026-07-05 00:02:24.395 [info] sys.path used to run Server:
+   c:\Users\yoga\.vscode\extensions\ms-python.black-formatter-2026.7.11811009\bundled\libs
+   c:\Users\yoga\.vscode\extensions\ms-python.black-formatter-2026.7.11811009\bundled\tool
+   C:\Users\yoga\AppData\Local\Programs\Python\Python313\python313.zip
+   C:\Users\yoga\AppData\Local\Programs\Python\Python313\DLLs
+   C:\Users\yoga\AppData\Local\Programs\Python\Python313\Lib
+   C:\Users\yoga\AppData\Local\Programs\Python\Python313
+   C:\Users\yoga\AppData\Local\Programs\Python\Python313\Lib\site-packages
+2026-07-05 00:02:24.417 [info] C:\Users\yoga\AppData\Local\Programs\Python\Python313\python.exe -m black --version
+2026-07-05 00:02:24.433 [info] CWD Black Formatter: c:\Users\yoga\Desktop\django-work-place\shopping_cart
+2026-07-05 00:02:24.442 [info] Version info for formatter running for c:\Users\yoga\Desktop\django-work-place\shopping_cart:
+black, 26.1.0 (compiled: no)
+Python (CPython) 3.13.5
+
+2026-07-05 00:02:24.448 [info] SUPPORTED black>=22.3.0
+FOUND black==26.1.0
+
