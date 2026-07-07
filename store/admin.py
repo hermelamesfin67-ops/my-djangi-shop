@@ -20,13 +20,13 @@ class CartAdmin(admin.ModelAdmin):
 
 @admin.register(CartItem)
 class CartItemAdmin(admin.ModelAdmin):
-    list_display = ('cart',
+    list_display = ('id',
+                    'cart',
                     'product',
                     'quantity',
                     'total_price',
                     )
     search_fields = ("product_name",)
-
 
 
 class OrderItemInline(admin.TabularInline):
@@ -38,12 +38,11 @@ class OrderItemInline(admin.TabularInline):
 class OrderAdmin(admin.ModelAdmin):
     list_display = ('id',
                     'user',
-                    
+
                     'status',
                     'created_at',
-                    
+
                     )
     search_fields = ("user_username",)
     list_filter = ("status",)
     inlines = [OrderItemInline]
-

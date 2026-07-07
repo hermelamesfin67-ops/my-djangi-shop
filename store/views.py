@@ -2,8 +2,8 @@ from django.http import JsonResponse
 from .models import Product, CartItem, OrderItem, Cart, Order
 # Create your views here.
 from django.shortcuts import get_object_or_404
-
-
+from django.views.decorators.csrf import csrf_exempt
+from django .contrib.auth.decorators import login_required
 def Checkout(request):
     cart = Cart.objects.get(user=request.user)
     cart_items = CartItem.objects.filter(cart=cart)
@@ -21,7 +21,7 @@ def Checkout(request):
             return JsonResponse({"error": f"{i.product.name} is out of stock"})
     OrderItem.objects.create(
         order=order,
-        Product=i.product,
+        product=i.product,
         quantity=i.quantity,
         price=i.product.price
 
@@ -52,7 +52,7 @@ def Product_views(request):
             "price": str(p.price),
             "stock": p.stock,
         })
-        return JsonResponse(data, safe=False)
+    return JsonResponse(data, safe=False)
 
 
 def Product_detail(request, product_id):
@@ -85,14 +85,16 @@ def add_to_cart(request,product_id):
             return JsonResponse({"error":"not enough stock"})
     return JsonResponse ({"message":"Product added to cart"})
 def view_cart(request):
-    cart = get_object_or_404(user=request.user)
+
+    cart = get_object_or_404(Cart,user=request.user)
     items = CartItem.objects.filter(cart=cart)
     data=[]
     total=0
     for i in items:
-        subtotal=i.product.price * i.quantity
-        total+= subtotal
-        data .append({
+        subtotal = i.product.price * i.quantity
+        total += subtotal
+
+        data.append({
             "product":i.product.name,
             "price":i.product.price,
             "quantity":i.quantity,
@@ -104,12 +106,16 @@ def view_cart(request):
     })    
 
 def remove_cart_item(request,item_id):
-    item =get_object_or_404(CartItem,id=item_id,cart_user=request.user)
+    item =get_object_or_404(CartItem, id=item_id, cart__user=request.user)
     item.delete()
 
     return JsonResponse ({"message":"item removed"})
+@csrf_exempt
+@login_required 
+
 def update_cart(request,item_id):
-    item = get_object_or_404(CartItem,id=item_id,cart_user=request.user)
+
+    item = get_object_or_404(CartItem, id=item_id ,cart__user=request.user)
 
     quantity = int(request.POST.get("quantity"))
 
